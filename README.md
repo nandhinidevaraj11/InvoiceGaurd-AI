@@ -78,8 +78,8 @@ These runs do not prove the real Gemini or Supabase services behave the same way
 - Setup check: [paste the result of `python -m scripts.check_setup`]
 - Manual test: [say what you uploaded and what happened]
 
-| Synthetic invoice | Expected | My result with real Gemini |
-|---|---|---|
+| Synthetic invoice | Expected 
+|---|---|
 | 1. Correct invoice | All checks pass 
 | 2. Wrong grand total | Total check fails 
 | 3. No invoice number | Required field fails
